@@ -1,0 +1,12 @@
+# Introduction to Portfolio Construction and Analysis
+
+In this section we will cover basics of porfolio construction with Python. We will cover topics like
+
+1. Analysing Returns
+2. Introduction to Portfolio Optimization
+3. Beyond Diversification
+4. Introduction to Asset-Liability Management.
+
+This this section we  introduces the basic risk and performance measures that are key to portfolio analysis and management. 
+After introducing volatility as the standard risk measure, we also provide a discussion of the statistical significance and persistence of non-normality risks, emphasizing an understanding of higher-order moments and how to use them for allocating to assets with non-normal returns.
+We also introduce downside risk measures such as Value-at-Risk and Conditional-Value-at-Risk measures, which are more relevant risk measures in the presence of non-normally distributed asset returns.
